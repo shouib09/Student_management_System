@@ -1,0 +1,71 @@
+package task2;
+
+import java.util.*;
+
+public class program1 {
+    public static void main(String[] args) {
+
+        Student1 st1 = new Student1();
+        st1.setStname("Goutham");
+        st1.setRollno(192312187);
+        st1.setDept("ECE");
+
+        Student1 st2 = new Student1();
+        st2.setStname("SHouibakthar");
+        st2.setRollno(192312208);
+        st2.setDept("CSE");
+
+        Student1 st3 = new Student1();
+        st3.setStname("Fareed");
+        st3.setRollno(192312629);
+        st3.setDept("CSE");
+
+        System.out.println(st1);
+        System.out.println(st2);
+        System.out.println(st3);
+
+        ArrayList<Student1> list = new ArrayList<>();
+        list.add(st1);
+        list.add(st2);
+        list.add(st3);
+
+        System.out.println(list);
+    }
+}
+
+class Student1 {
+    private String stname;
+    private int rollno;
+    private String dept;
+
+  
+    public String getStname() {
+        return stname;
+    }
+
+    public void setStname(String stname) {
+        this.stname = stname;
+    }
+
+  
+    public int getRoll() {
+        return roll;
+    }
+
+    public void setRollno(int roll) {
+        this.roll = roll;
+    }
+
+    
+    public String getDept() {
+        return dept;
+    }
+
+    public void setDept(String dept) {
+        this.dept = dept;
+    }
+
+    public String toString() {
+        return stname + " " + roll + " " + dept;
+    }
+}
