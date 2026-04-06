@@ -10,12 +10,12 @@ public class program1 {
         st1.setRollno(192312187);
         st1.setDept("ECE");
 
-        Student1 st2 = new Student1();
+        Student2 st2 = new Student1();
         st2.setStname("SHouibakthar");
         st2.setRollno(192312208);
         st2.setDept("CSE");
 
-        Student1 st3 = new Student1();
+        Student3 st3 = new Student1();
         st3.setStname("Fareed");
         st3.setRollno(192312629);
         st3.setDept("CSE");
